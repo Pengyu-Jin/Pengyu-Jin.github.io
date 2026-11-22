@@ -15,6 +15,8 @@
 
 ## CPU
 
+CPU厂商：intel、AMD
+
 ## 主板
 
 ## 散热器
@@ -52,6 +54,8 @@ AIC厂商-N卡：Asus、msi、colorful、影驰、zotac、INNO3D、耕升、铭�
 ## 机箱
 
 ## 显示器
+
+原来的显示器：三星 27英寸 1080p
 
 ## 键鼠
 
