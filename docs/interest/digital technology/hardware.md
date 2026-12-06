@@ -62,3 +62,29 @@ AIC厂商-N卡：Asus、msi、colorful、影驰、zotac、INNO3D、耕升、铭�
 AULA-F87pro
 
 Logitech-M720
+
+
+## Game Benchmarks
+
+> 参考资料：[Explanation of different performance metrics -- CapFrameX](https://www.capframex.com/blog/post/Explanation%20of%20different%20performance%20metrics){:target=_blank}
+
+FPS（平均帧率 / Frames Per Second）:每秒渲染的画面帧数（单位：`fps` 或 `Hz`），数值越高画面越流畅。
+
+FT（平均帧时间 / Frametime）：相邻两帧画面之间的时间间隔（单位：`ms`），即 *The time intervals between the individual images*。与平均帧率互为倒数，即 $\text{FPS} = \frac{1000}{\text{FT (ms)}}$
+
+1%（1% Low / P1 帧率）：把录制期间每一帧的耗时（FT）换算成等效帧率后，从低到高排序，取第 $1\%$ 分位点对应的帧率（或最慢 $1\%$ 帧的平均帧耗时换算帧率）。
+
+!!! info 
+
+    假设最慢的2 帧，一帧花了100 ms（换算 10 fps），另一帧卡死了花了 500 ms（换算 2 fps）：
+    
+    平均耗时是 $(100 + 500) / 2 = 300\text{ ms}$，换算回来是 $1000 / 300 \approx 3.33\text{ fps}$。
+
+    故 $1\%: 3.33\text{fps}$
+
+GPU Clock（GPU 运行频率）：显卡核心的实时工作时钟频率（单位：MHz），反映显卡的算力输出挡位；满载游戏时应稳在标称加速频率附近，若伴随高温大幅下跌则说明触发了过热或功耗降频。
+
+CPU Clock（CPU 运行频率）：处理器核心的实时工作时钟频率（单位：MHz），直接决定单核指令处理速度；游戏通常只吃满少数核心，因此总占用率低但频率跑满属于正常现象。
+
+
+
